@@ -4,8 +4,8 @@
 
   --font-sans: "DM Sans", system-ui, sans-serif;
 
-  --color-base: #0B0D12;       /* Fundo principal */
-  --color-panel: #12151D;      /* Fundo secundário */
+  --color-base-bg: #0B0D12;       /* Fundo principal */
+  --color-panel-bg: #12151D;      /* Fundo secundário */
   --color-surface: #191D27;    /* Cartões e campos */
   --color-line: #272C38;       /* Bordas */
   --color-line-strong: #3A4050;
@@ -19,7 +19,7 @@
 }
 
 body {
-  background-color: var(--color-base);
+  background-color: var(--color-base-bg);
   color: var(--color-ink);
   font-family: var(--font-sans);
   /* Deixa o texto mais fino e nítido no macOS e iOS */
