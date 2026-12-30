@@ -1,9 +1,5 @@
 
-// cover / banner: caminhos de arquivos dentro de public/images/<slug>/.
-// Em React, um arquivo de public/ é acessado pela raiz: "/images/...".
 // colors: cores usadas nas imagens (útil para um fundo enquanto a imagem carrega).
-// popularity: maior = mais popular (usado na ordenação "Mais populares").
-// featured: jogo exibido no hero da Home.
 
 export const games = [
   {

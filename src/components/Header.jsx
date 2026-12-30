@@ -3,9 +3,9 @@ import Logo from "../assets/gamediscovery-logo.png"
 function Header() {
 
   return (
-    <header className="border-1 border-line">
+    <header className="border-1 border-line px-2">
 
-        <div className="flex items-center justify-between pt-3.5 pb-3.5 m-auto max-w-[1200px]">
+        <div className="flex items-center justify-between py-3.5 m-auto max-w-300">
 
             <a href="">
               <img src={Logo} alt="Logo GameDiscovery" className="max-w-[220px]"/>
