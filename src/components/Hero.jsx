@@ -9,8 +9,9 @@ function Hero() {
     const featuredGame = games.find((game) => game.featured)
 
   return (
-    <section className="max-w-300 px-3.5 m-auto">
-        <div className="grid grid-cols-2 py-15">
+    <section>
+
+        <div className="grid grid-cols-2 gap-12 py-15 max-w-300 px-3.5 m-auto">
 
             <div>
                 <div className="flex flex-col gap-5">
@@ -21,7 +22,7 @@ function Hero() {
                     <p className="text-soft font-medium max-w-md leading-loose">{featuredGame.description}</p>
                     <div className="flex gap-3">
                         {featuredGame.genres.map((genre) => 
-                            <span className="bg-surface text-sm border border-line py-1.5 px-2.5 tracking-wide font-medium rounded-xl">
+                            <span key={genre} className="bg-surface text-sm border border-line py-1.5 px-2.5 tracking-wide font-medium rounded-xl">
                                 {genre}
                             </span>
                         )}
@@ -31,31 +32,32 @@ function Hero() {
                     </button>
                 </div>
             </div>
+
             <img src={featuredGame.banner} alt={`Banner de ${featuredGame.name}`} className="h-full border border-line object-cover rounded-3xl shadow-[0_0_30px_rgba(139,92,246,0.25)]" />
 
+            <dl className="grid grid-cols-4 col-span-2 border border-line rounded-2xl">
+                <HeroInfoItem 
+                    label="Nota" 
+                    size="text-2xl" 
+                    showStar={true} 
+                    value={featuredGame.rating} 
+                    isRating={true} 
+                />
+                <HeroInfoItem 
+                    label="Lançamento" 
+                    value={new Date(featuredGame.releaseDate).toLocaleDateString("pt-BR")}
+                />
+                <HeroInfoItem 
+                    label="Desenvolvedor(a)" 
+                    value={featuredGame.developer} 
+                />
+                <HeroInfoItem 
+                    label="Plataformas" 
+                    value={featuredGame.platforms.join(' · ')} 
+                />
+            </dl>
+            
         </div>
-
-        <dl className="grid grid-cols-4 border border-line rounded-2xl">
-            <HeroInfoItem 
-                label="Nota" 
-                size="text-2xl" 
-                showStar="true" 
-                value={featuredGame.rating} 
-                isRating="true" 
-            />
-            <HeroInfoItem 
-                label="Lançamento" 
-                value={new Date(featuredGame.releaseDate).toLocaleDateString("pt-BR")}
-            />
-            <HeroInfoItem 
-                label="Desenvolvedor(a)" 
-                value={featuredGame.developer} 
-            />
-            <HeroInfoItem 
-                label="Plataformas" 
-                value={featuredGame.platforms.join(' · ')} 
-            />
-        </dl>
 
     </section>
   )
