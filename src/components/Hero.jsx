@@ -9,9 +9,9 @@ function Hero() {
     const featuredGame = games.find((game) => game.featured)
 
   return (
-    <section>
+    <section className="px-page">
 
-        <div className="grid grid-cols-2 gap-12 py-15 max-w-300 px-3.5 m-auto">
+        <div className="grid grid-cols-2 gap-12 py-15 container-page">
 
             <div>
                 <div className="flex flex-col gap-5">
@@ -61,7 +61,6 @@ function Hero() {
 
     </section>
   )
-
 }
 
 export default Hero

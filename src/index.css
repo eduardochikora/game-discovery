@@ -18,6 +18,15 @@
 
 }
 
+@utility container-page {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+@utility px-page {
+  padding-inline: 1.2rem;
+}
+
 body {
   background-color: var(--color-base-bg);
   color: var(--color-ink);

@@ -1,6 +1,6 @@
 import { Star } from "lucide-react"
 
-function HeroInfoItem({ label, size, showStar = false, value, isRating = false }) {
+function HeroInfoItem({ label, size = "text-base", showStar = false, value, isRating = false }) {
 
   return (
     <div className="flex flex-col p-5 gap-3.5">

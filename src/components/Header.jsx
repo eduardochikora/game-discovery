@@ -5,7 +5,7 @@ function Header() {
   return (
     <header className="border-b border-line px-2">
 
-        <div className="flex items-center justify-between py-3.5 m-auto max-w-300">
+        <div className="flex items-center justify-between py-3.5 container-page">
 
             <a href="">
               <img src={Logo} alt="Logo GameDiscovery" className="max-w-[220px]" />
@@ -29,7 +29,6 @@ function Header() {
 
     </header>
   )
-
 }
 
 export default Header
